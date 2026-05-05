@@ -1,0 +1,72 @@
+WEBVTT
+
+NOTE ==================== SECTION 6: CATTLE FEEDING ====================
+
+00:00:00.000 --> 00:00:00.100
+kind: metadata
+BG:CattleFeeding1.mp4
+
+00:00:00.000 --> 00:00:09.000
+EN: Feeding directly determines how much milk an animal produces. The right feed in the right quantity maintains health, supports reproduction, and maximises milk yield.
+KN: ಆಹಾರ ನೇರವಾಗಿ ಪ್ರಾಣಿ ಎಷ್ಟು ಹಾಲು ಉತ್ಪಾದಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ. ಸರಿಯಾದ ಪ್ರಮಾಣದ ಸರಿಯಾದ ಆಹಾರ ಆರೋಗ್ಯವನ್ನು ಕಾಪಾಡುತ್ತದೆ, ಸಂತಾನೋತ್ಪತ್ತಿಯನ್ನು ಬೆಂಬಲಿಸುತ್ತದೆ, ಮತ್ತು ಹಾಲಿನ ಇಳುವರಿಯನ್ನು ಗರಿಷ್ಠಗೊಳಿಸುತ್ತದೆ.
+
+00:00:10.000 --> 00:00:21.000
+EN: Each animal receives a Total Mixed Ration — green fodder, dry fodder, and concentrate — delivered twice daily, at 6 in the morning and 4 in the afternoon.
+KN: ಪ್ರತಿ ಪ್ರಾಣಿ ಒಟ್ಟು ಮಿಶ್ರ ರೇಷನ್ ಪಡೆಯುತ್ತದೆ — ಹಸಿರು ಮೇವು, ಒಣ ಮೇವು ಮತ್ತು ಸಾಂದ್ರ ಆಹಾರ — ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ, ಬೆಳಿಗ್ಗೆ 6 ಮತ್ತು ಮಧ್ಯಾಹ್ನ 4 ಗಂಟೆಗೆ.
+
+NOTE --- OVERLAY: Feeder.mp4 ---
+00:00:22.000 --> 00:00:22.100
+kind: metadata
+OVERLAY:CattleFeeding2.mp4
+
+00:00:22.000 --> 00:00:34.000
+EN: Green fodder — Napier grass, Maize, Berseem, and Lucerne — is chopped into 2 to 3 centimetre pieces before feeding. A milking cow requires 25 to 35 kilograms of green fodder per day.
+KN: ಹಸಿರು ಮೇವು — ನೇಪಿಯರ್ ಹುಲ್ಲು, ಜೋಳ, ಬರ್ಸೀಮ್ ಮತ್ತು ಲೂಸರ್ನ್ — 2 ರಿಂದ 3 ಸೆಂ.ಮೀ ತುಂಡುಗಳಾಗಿ ಕತ್ತರಿಸಲಾಗುತ್ತದೆ. ಒಂದು ಹಾಲು ನೀಡುವ ಹಸುವಿಗೆ ದಿನಕ್ಕೆ 25 ರಿಂದ 35 ಕಿಲೋಗ್ರಾಂ ಬೇಕು.
+
+00:00:34.500 --> 00:00:34.600
+kind: metadata
+OVERLAY:none
+
+NOTE === BG SWITCH: HimalayanRockSalt area ===
+00:00:35.000 --> 00:00:35.100
+kind: metadata
+BG_LOOP:RockSalt.mp4
+
+00:00:35.000 --> 00:00:59.000
+EN: Along with fodder, mineral supplementation is critical. Fifty grams of mineral mixture is added to every animal's ration daily. Skipping minerals causes reduced milk production, weak bones, and poor reproduction. You can see the Himalayan rock salt blocks here — provided free-choice so cattle can lick them as needed to balance sodium and trace mineral requirements.
+KN: ಮೇವಿನೊಂದಿಗೆ ಖನಿಜಗಳ ಪೂರಕ ಅತ್ಯಗತ್ಯ. ಪ್ರತಿ ಪ್ರಾಣಿಗೆ ದಿನಕ್ಕೆ 50 ಗ್ರಾಂ ಖನಿಜ ಮಿಶ್ರಣವನ್ನು ಸೇರಿಸಲಾಗುತ್ತದೆ. ಖನಿಜಗಳನ್ನು ಬಿಟ್ಟರೆ ಹಾಲಿನ ಉತ್ಪಾದನೆ ಕಡಿಮೆಯಾಗುತ್ತದೆ, ಮೂಳೆಗಳು ದುರ್ಬಲವಾಗುತ್ತವೆ ಮತ್ತು ಸಂತಾನೋತ್ಪತ್ತಿ ಕೆಡುತ್ತದೆ. ಹಿಮಾಲಯನ್ ಕಲ್ಲುಪ್ಪು ಬ್ಲಾಕ್‌ಗಳನ್ನು ನೀವು ಇಲ್ಲಿ ನೋಡಬಹುದು — ಸೋಡಿಯಂ ಮತ್ತು ಸೂಕ್ಷ್ಮ ಖನಿಜ ಅಗತ್ಯಗಳನ್ನು ಸಮತೋಲನಗೊಳಿಸಲು ಜಾನುವಾರುಗಳು ಬೇಕಾದಂತೆ ನೆಕ್ಕುತ್ತವೆ.
+
+00:00:48.000 --> 00:00:59.000
+EN: You can see the Himalayan rock salt blocks here — provided free-choice so cattle can lick them as needed to balance sodium and trace mineral requirements.
+KN: ಹಿಮಾಲಯನ್ ಕಲ್ಲುಪ್ಪು ಬ್ಲಾಕ್‌ಗಳನ್ನು ನೀವು ಇಲ್ಲಿ ನೋಡಬಹುದು — ಸೋಡಿಯಂ ಮತ್ತು ಸೂಕ್ಷ್ಮ ಖನಿಜ ಅಗತ್ಯಗಳನ್ನು ಸಮತೋಲನಗೊಳಿಸಲು ಜಾನುವಾರುಗಳು ಬೇಕಾದಂತೆ ನೆಕ್ಕುತ್ತವೆ.
+
+NOTE === BG SWITCH: Feeder area ===
+00:01:00.000 --> 00:01:00.100
+kind: metadata
+BG_LOOP:Feeder1360bg.mp4
+
+NOTE --- OVERLAY: Feeder2.mp4 ---
+00:01:01.000 --> 00:01:01.100
+kind: metadata
+OVERLAY:Feeder2.mp4
+
+00:01:00.000 --> 00:01:13.000
+EN: One kilogram of concentrate is given for every 2.5 to 3 litres of milk produced that day. The mix includes groundnut cake, maize grain, wheat bran, and mineral mixture.
+KN: ದಿನಕ್ಕೆ ಪ್ರತಿ 2.5 ರಿಂದ 3 ಲೀಟರ್ ಹಾಲಿಗೆ ಒಂದು ಕಿಲೋ ಸಾಂದ್ರ ಆಹಾರ. ಮಿಶ್ರಣದಲ್ಲಿ ಶೇಂಗಾ ಹಿಂಡಿ, ಜೋಳದ ಕಾಳು, ಗೋಧಿ ತೌಡು ಮತ್ತು ಖನಿಜ ಮಿಶ್ರಣವಿರುತ್ತದೆ.
+
+00:01:13.500 --> 00:01:13.600
+kind: metadata
+OVERLAY:none
+
+NOTE --- OVERLAY: MixingFeeder.mp4 ---
+00:01:15.000 --> 00:01:15.100
+kind: metadata
+OVERLAY:MixingFeeder.mp4
+
+00:01:15.000 --> 00:02:02.000
+EN: Every animal receives a maintenance ration of 2.5 kilograms of concentrate daily — regardless of yield. For pregnant cows, an additional 0.5 to 1 kilogram is added in the last six weeks before calving — a practice called steaming up. Dry fodder is also provided, with urea treatment improving its digestibility. Modern silage technology ensures consistent nutrition even when fresh fodder is scarce.
+KN: ಪ್ರತಿ ಪ್ರಾಣಿಗೆ ದಿನಕ್ಕೆ 2.5 ಕಿಲೋ ಸಾಂದ್ರ ಆಹಾರ ನಿರ್ವಹಣಾ ರೇಷನ್ — ಇಳುವರಿ ಲೆಕ್ಕಿಸದೆ. ಗರ್ಭಿಣಿ ಹಸುಗಳಿಗೆ ಕರು ಜನನದ ಕೊನೆಯ ಆರು ವಾರಗಳಲ್ಲಿ ಹೆಚ್ಚುವರಿ 0.5 ರಿಂದ 1 ಕಿಲೋ ಸೇರಿಸಲಾಗುತ್ತದೆ — ಇದನ್ನು ಸ್ಟೀಮಿಂಗ್ ಅಪ್ ಎಂದು ಕರೆಯುತ್ತಾರೆ. ಒಣ ಮೇವು ಒದಗಿಸಲಾಗುತ್ತದೆ, ಯೂರಿಯಾ ಸಂಸ್ಕರಣೆ ಜೀರ್ಣಶಕ್ತಿಯನ್ನು ಸುಧಾರಿಸುತ್ತದೆ. ಆಧುನಿಕ ಸೈಲೇಜ್ ತಂತ್ರಜ್ಞಾನ ತಾಜಾ ಮೇವು ಕಡಿಮೆಯಾದಾಗಲೂ ನಿರಂತರ ಪೋಷಣೆಯನ್ನು ಖಾತ್ರಿಪಡಿಸುತ್ತದೆ.
+
+00:02:02.500 --> 00:02:02.600
+kind: metadata
+OVERLAY:none

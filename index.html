@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#04060d" />
+    <meta name="color-scheme" content="dark" />
+
+    <title>The Dairy Farm — A 360° Walkthrough · Veterinary College, Hebbal</title>
+    <meta
+      name="description"
+      content="A guided 360° immersive walkthrough of an Indian dairy farm. Twelve chapters covering biosecurity, housing, breed selection, feeding, milking, and cooperative collection — narrated in English and Kannada."
+    />
+
+    <!-- Open Graph / social previews -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="The Dairy Farm — 360° Walkthrough" />
+    <meta
+      property="og:description"
+      content="Step-by-step 360° immersive tour of an Indian dairy farm. English and Kannada narration."
+    />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:site_name" content="Veterinary College Dairy Farm · Hebbal" />
+
+    <!-- Inline SVG favicon — gold disc with VC monogram, no asset round-trip -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="%23040711"/><circle cx="32" cy="32" r="22" fill="%23e8a838"/><text x="32" y="40" font-family="system-ui, sans-serif" font-size="20" font-weight="800" fill="%231a1408" text-anchor="middle">VC</text></svg>'
+    />
+
+    <!-- Preconnect for Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&display=swap"
+    />
+
+    <style>
+      *,
+      *::before,
+      *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body,
+      #root {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #04060d;
+        font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+        color: #f7fbff;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+      }
+      body {
+        overscroll-behavior: none;
+      }
+      ::selection {
+        background: rgba(245, 199, 126, 0.4);
+        color: #1a1408;
+      }
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: rgba(13, 22, 40, 0.4);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: rgba(245, 199, 126, 0.25);
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: rgba(245, 199, 126, 0.4);
+      }
+
+      /* Initial loading splash before React hydrates */
+      .pre-loader {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        background: #04060d;
+        z-index: 9999;
+        transition: opacity 400ms ease-out;
+      }
+      .pre-loader-spinner {
+        width: 38px;
+        height: 38px;
+        border: 2px solid rgba(245, 199, 126, 0.18);
+        border-top-color: #f5c77e;
+        border-radius: 50%;
+        animation: spin 700ms linear infinite;
+      }
+      .pre-loader-text {
+        font-size: 11px;
+        letter-spacing: 0.22em;
+        color: #7a8aa6;
+        text-transform: uppercase;
+        font-weight: 600;
+      }
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="pre-loader" id="pre-loader">
+        <div class="pre-loader-spinner"></div>
+        <div class="pre-loader-text">Preparing the dairy farm</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      // Hide the pre-loader once React has rendered something into #root.
+      const observer = new MutationObserver(() => {
+        const root = document.getElementById('root');
+        if (root && root.children.length > 1) {
+          const pre = document.getElementById('pre-loader');
+          if (pre) {
+            pre.style.opacity = '0';
+            setTimeout(() => pre.remove(), 400);
+          }
+          observer.disconnect();
+        }
+      });
+      observer.observe(document.getElementById('root'), { childList: true, subtree: true });
+    </script>
+  </body>
+</html>
