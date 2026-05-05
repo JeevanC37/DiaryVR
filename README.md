@@ -143,8 +143,135 @@ Place the 360° video sources under `public/videos/` (the playlist loads `/video
 
 ---
 
+## Requirements
+
+- **Node.js** 16+ and npm 8+
+- **Modern browser** with WebGL and WebXR support:
+  - Chrome 90+ (desktop & Android)
+  - Firefox 88+
+  - Safari 14.1+ (iOS)
+  - Meta Quest Browser (on Quest 2/3)
+- **HTTPS or localhost** for WebXR access (browsers require a secure context)
+
+---
+
+## Key Features
+
+✨ **12-chapter immersive experience** — Comprehensive walkthrough of dairy farm operations
+
+🎬 **360° video with synchronized overlays** — Dynamic background and floating panel switching via WebVTT metadata cues
+
+🌐 **Bilingual narration** — English and Kannada audio with fallback to browser-based TTS
+
+🥽 **WebXR support** — Full immersive VR on Meta Quest and other XR headsets
+
+📱 **Desktop & mobile-friendly** — Play on any modern browser or enter VR mode on supported devices
+
+♿ **Accessible** — Subtitle support, adjustable text, Web Speech API narration fallback
+
+⚡ **Vite-based build** — Fast development experience with HMR
+
+---
+
+## Video Encoding
+
+For Meta Quest and bandwidth-constrained environments, a PowerShell script and shell script are provided to re-encode video sources:
+
+```bash
+# Encode all videos for Quest optimization
+npm run encode:all
+
+# Or encode a specific chapter
+bash scripts/reencode-one-chapter.sh section05
+```
+
+Edited outputs are placed in `public/videos/optimized/` and can be referenced by updating `public/vtt/*.vtt` files.
+
+---
+
+## Customization
+
+### Change narration voices
+
+Edit `scripts/generate-audio.mjs` to use different voices from Microsoft Edge TTS:
+
+```javascript
+const voices = {
+  en: 'en-IN-NeerjaNeural',  // Change this
+  kn: 'kn-IN-SapnaNeural'     // And this
+};
+```
+
+Then run:
+```bash
+npm run audio:generate
+```
+
+### Modify chapters
+
+1. Add or update VTT files in `public/vtt/`
+2. Add new chapter entries to `src/playlist.js`
+3. Add corresponding narration MP3s to `public/audios/`
+
+---
+
+## Troubleshooting
+
+### "Failed to fetch video" error
+- Ensure video files exist under `public/videos/`
+- Check file paths in `public/vtt/*.vtt` match actual filenames
+- For CORS issues on cross-origin URLs, consider hosting media locally
+
+### WebXR not working
+- Ensure you're accessing over HTTPS or localhost
+- Check that your browser/headset supports WebXR
+- On Quest, use the built-in Meta Quest Browser for best compatibility
+- Try ngrok or cloudflared tunnels for local HTTPS access
+
+### Audio not playing
+- Confirm MP3 files exist under `public/audios/` with correct naming format
+- Check browser console for playback errors
+- The fallback Web Speech API will activate automatically for silent/missing files
+- Adjust audio levels in browser DevTools if needed
+
+### Performance issues in VR
+- Reduce video quality or bitrate in Quest-optimized encodes
+- Lower browser rendering resolution or refresh rate settings
+- Check for excessive geometry in Three.js scene (use DevTools Frame Rate)
+
+---
+
+## Development
+
+### Project structure highlights
+
+- `src/hooks/` — Custom React hooks for video, audio, VTT, and network quality
+- `src/components/` — React Three Fiber scene components and UI overlays
+- `public/vtt/` — WebVTT files with metadata cues controlling experience flow
+- `scripts/` — Video encoding and audio generation utilities
+
+### Contributing
+
+Contributions are welcome! Please:
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/your-feature`)
+3. Commit your changes (`git commit -m 'Add your feature'`)
+4. Push to the branch (`git push origin feature/your-feature`)
+5. Open a Pull Request
+
+---
+
+## License
+
+This project is proprietary. All rights reserved. Contact the Veterinary College, Hebbal for licensing inquiries.
+
+---
+
 ## Credits
 
-- 360° capture: Insta360 X4
-- Built on: React 18, React Three Fiber 8, @react-three/xr 6, Three.js 0.160
-- Veterinary College, Hebbal, Bengaluru
+- **360° capture**: Insta360 X4
+- **Built on**: React 18, React Three Fiber 8, @react-three/xr 6, Three.js 0.160
+- **Institution**: Veterinary College, Hebbal, Bengaluru
+- **Audio TTS**: Microsoft Edge Neural Voices
+- **Hosting**: Vite + React
